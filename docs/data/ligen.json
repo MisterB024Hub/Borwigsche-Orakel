@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-05T18:12:42+00:00",
+ "stand": "2026-12-06T18:01:20+00:00",
  "ligen": [
   {
    "id": "svsh-212",
@@ -1630,7 +1630,7 @@
     {
      "id": "7",
      "name": "SF Wilstermarsch & Itzehoe 1 (J)",
-     "dwz": 1899
+     "dwz": 1906
     },
     {
      "id": "8",
@@ -2454,24 +2454,24 @@
      "datum": "2026-12-13",
      "heim": "9018",
      "gast": "9014",
-     "bh": null,
-     "bg": null
+     "bh": 1.5,
+     "bg": 4.5
     },
     {
      "runde": 4,
      "datum": "2026-12-13",
      "heim": "9015",
      "gast": "9013",
-     "bh": null,
-     "bg": null
+     "bh": 0.0,
+     "bg": 0.0
     },
     {
      "runde": 4,
      "datum": "2026-12-13",
      "heim": "9012",
      "gast": "9016",
-     "bh": null,
-     "bg": null
+     "bh": 4.5,
+     "bg": 1.5
     },
     {
      "runde": 4,
