@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-29T07:27:16+00:00",
+ "stand": "2026-12-30T17:10:55+00:00",
  "ligen": [
   {
    "id": "svsh-212",
@@ -25,7 +25,7 @@
     {
      "id": "2",
      "name": "Kieler SG",
-     "dwz": 2035
+     "dwz": 2040
     },
     {
      "id": "3",
@@ -55,7 +55,7 @@
     {
      "id": "8",
      "name": "Agon Neumünster 2",
-     "dwz": 1927
+     "dwz": 1928
     },
     {
      "id": "9",
@@ -490,12 +490,12 @@
     {
      "id": "9",
      "name": "SG Phoenix Gettorf",
-     "dwz": 1862
+     "dwz": 1861
     },
     {
      "id": "10",
      "name": "SK Doppelbauer Kiel 4",
-     "dwz": 1905
+     "dwz": 1924
     }
    ],
    "spiele": [
@@ -880,7 +880,7 @@
     {
      "id": "1",
      "name": "SK Doppelbauer Kiel 5",
-     "dwz": 1861
+     "dwz": 1851
     },
     {
      "id": "2",
@@ -1175,7 +1175,7 @@
     {
      "id": "2",
      "name": "SK Doppelbauer Kiel 7",
-     "dwz": 1750
+     "dwz": 1752
     },
     {
      "id": "3",
@@ -1185,7 +1185,7 @@
     {
      "id": "4",
      "name": "SG Phoenix Gettorf 2",
-     "dwz": 1612
+     "dwz": 1615
     },
     {
      "id": "5",
@@ -1200,12 +1200,12 @@
     {
      "id": "7",
      "name": "VSF Flintbek 4",
-     "dwz": 1737
+     "dwz": 1736
     },
     {
      "id": "8",
      "name": "SC Agon Neumünster 7",
-     "dwz": 1723
+     "dwz": 1714
     },
     {
      "id": "9",
@@ -1620,7 +1620,7 @@
     {
      "id": "5",
      "name": "Elmshorner SC 1 (J)",
-     "dwz": 1832
+     "dwz": 1829
     },
     {
      "id": "6",
@@ -1635,7 +1635,7 @@
     {
      "id": "8",
      "name": "Raisdorfer SG 2 (J)",
-     "dwz": 1717
+     "dwz": 1738
     },
     {
      "id": "9",
@@ -1645,7 +1645,7 @@
     {
      "id": "10",
      "name": "SV Bad Oldesloe 1 (J)",
-     "dwz": 1722
+     "dwz": 1745
     }
    ],
    "spiele": [
