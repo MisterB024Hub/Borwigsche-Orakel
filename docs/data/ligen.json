@@ -1,5 +1,5 @@
 {
- "stand": "2027-01-01T07:18:30+00:00",
+ "stand": "2027-01-02T06:50:12+00:00",
  "ligen": [
   {
    "id": "svsh-212",
@@ -2030,7 +2030,7 @@
     {
      "id": "8922",
      "name": "Hamburger SK",
-     "dwz": 2107
+     "dwz": 2105
     },
     {
      "id": "9005",
@@ -2065,7 +2065,7 @@
     {
      "id": "9007",
      "name": "SVgg Blankenese",
-     "dwz": 1945
+     "dwz": 1931
     }
    ],
    "spiele": [
@@ -2314,7 +2314,7 @@
     {
      "id": "9011",
      "name": "AE Magdeburg",
-     "dwz": 2163
+     "dwz": 2179
     },
     {
      "id": "9012",
@@ -2324,12 +2324,12 @@
     {
      "id": "9013",
      "name": "KSV Rochade Gött",
-     "dwz": 1982
+     "dwz": 1990
     },
     {
      "id": "9015",
      "name": "Roch. Braunschweig",
-     "dwz": 2018
+     "dwz": 2028
     },
     {
      "id": "9018",
@@ -2628,7 +2628,7 @@
     {
      "id": "8907",
      "name": "TSG Oberschöneweide",
-     "dwz": 2107
+     "dwz": 2100
     },
     {
      "id": "8909",
